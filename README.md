@@ -1,4 +1,4 @@
-# Global Bank Support AI
+# Global Bank Customer Support AI
 
 **Live Demo:** [https://customersupportai-gvkr.streamlit.app/](https://customersupportai-gvkr.streamlit.app/)
 
