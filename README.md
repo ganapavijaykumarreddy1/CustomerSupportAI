@@ -1,5 +1,7 @@
 # Global Bank Support AI
 
+**Live Demo:** [https://customersupportai-gvkr.streamlit.app/](https://customersupportai-gvkr.streamlit.app/)
+
 A Production-Ready AI-Powered Customer Support Platform built with Streamlit, Groq (Llama-3), and Google Gemini Embeddings.
 
 ## Architecture
