@@ -1,0 +1,48 @@
+# Acme Corp - Product Catalog and Knowledge Base
+
+## Introduction
+Acme Corp is the world's leading manufacturer of high-tech gadgets, futuristic transportation, and advanced survival gear. Founded in 1985, our mission is to provide innovative solutions to everyday problems.
+
+## Products
+
+### 1. The Acme Rocket Skates
+- **Price:** $499.99
+- **Description:** Strap these rockets to your feet and travel at speeds up to 150 mph. Perfect for catching fast-moving targets.
+- **Safety Warning:** Do not use near open flames or busy intersections. Acme Corp is not responsible for injuries caused by sudden stops.
+- **Warranty:** 30 days limited warranty covering manufacturing defects only.
+
+### 2. The Portable Hole
+- **Price:** $1,200.00
+- **Description:** A foldable, re-usable hole that can be placed on any solid surface to instantly create a 10-foot deep pit. Easily peels off the ground when you are done.
+- **Common Uses:** Trapping roadrunners, storing excess luggage, temporary basements.
+
+### 3. The Acme Giant Rubber Band
+- **Price:** $45.50
+- **Description:** A heavy-duty, industrial-strength rubber band stretching up to 500 feet. Can be used as a slingshot mechanism for boulders or humans.
+
+### 4. The Acme Tornado Kit
+- **Price:** $250.00
+- **Description:** Just add water! This kit generates an instant F5 tornado on demand. 
+- **Disclaimer:** Cannot be stopped once initiated. Use with extreme caution.
+
+## Customer Support Policies
+
+**Return Policy:**
+We offer a strict 14-day return policy on all items, provided they are in their original packaging and have not exploded. The Portable Hole cannot be returned if it has been lost inside another Portable Hole.
+
+**Shipping:**
+We offer free overnight shipping on all orders over $1,000. For orders under $1,000, flat-rate shipping is $50 via Acme Delivery Drones.
+
+**Contact Hours:**
+Our support team is available Monday through Friday, 9:00 AM to 5:00 PM Desert Time.
+
+## Frequently Asked Questions (FAQ)
+
+**Q: My Rocket Skates won't stop. What do I do?**
+A: Wait until they run out of fuel (approximately 45 minutes) or collide with a soft object. Next time, ensure the emergency brake lever is lubricated before use.
+
+**Q: Do you ship internationally?**
+A: Yes, we ship worldwide, though delivery times may vary due to drone airspace restrictions.
+
+**Q: Is the Tornado Kit safe for indoor use?**
+A: No. Under no circumstances should the Tornado Kit be activated indoors.
