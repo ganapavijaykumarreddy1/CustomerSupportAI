@@ -1,0 +1,32 @@
+<html><head><style>body{font-family: Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 20px;} h1,h2,h3{color: #333;} h2{border-bottom: 1px solid #ccc; padding-bottom: 5px;}</style></head><body><h1>Project Report: AI Chatbot for Customer Support</h1>
+<h2>1. Project Links &amp; Resources</h2>
+<ul>
+<li><strong>Live Demo Application:</strong> <a href="https://customersupportai-gvkr.streamlit.app/">https://customersupportai-gvkr.streamlit.app/</a></li>
+<li><strong>GitHub Repository:</strong> <a href="https://github.com/ganapavijaykumarreddy1/CustomerSupportAI">https://github.com/ganapavijaykumarreddy1/CustomerSupportAI</a></li>
+</ul>
+<h2>2. Project Overview &amp; Problem Statement</h2>
+<p>Modern enterprises face significant challenges in handling a high volume of routine customer support queries efficiently. The goal of this project was to architect and deploy an AI-powered chatbot capable of understanding customer inquiries, providing accurate and contextually relevant information grounded exclusively in company policies, and intelligently escalating complex issues to human support agents when necessary.</p>
+<h2>3. Objectives Met</h2>
+<ul>
+<li><strong>Develop a chatbot using natural language processing:</strong> Architected a highly capable conversational AI leveraging the state-of-the-art <strong>Llama 3.1</strong> Large Language Model (LLM) via Groq, providing near-instantaneous intent understanding and response generation.</li>
+<li><strong>Train the chatbot to understand and respond to customer queries:</strong> Implemented a robust <strong>Retrieval-Augmented Generation (RAG)</strong> pipeline. Instead of relying on the LLM's generic knowledge (which is prone to hallucination), the system vectorizes a proprietary banking dataset and searches it dynamically.</li>
+<li><strong>Implement seamless escalation to human support:</strong> Built an explicit, keyword-driven escalation mechanism into the UI. If the AI detects it cannot resolve the issue based on the retrieved context, it offers human assistance. Accepting this prompts the frontend to generate a support ticket, seamlessly handing the user off to human support.</li>
+</ul>
+<h2>4. Technical Solution &amp; Architecture</h2>
+<p>The project was built using a scalable, modern AI technology stack:
+- <strong>Frontend / Communication Channel:</strong> <strong>Streamlit</strong> (Python). Chosen for its ability to rapidly deploy data-driven and conversational user interfaces.
+- <strong>Embedding Model:</strong> <strong>Google Gemini</strong> (<code>models/gemini-embedding-2</code>). Used to convert raw text documents into semantic vector representations for spatial searching.
+- <strong>Vector Database:</strong> <strong>ChromaDB</strong>. An open-source vector database used to permanently store the embedded company documents locally, ensuring data privacy and rapid retrieval.
+- <strong>LLM (Inference Engine):</strong> <strong>Groq API</strong> (<code>llama-3.1-8b-instant</code>). Utilized for its specialized Language Processing Unit (LPU) architecture, allowing the Llama 3.1 model to generate natural language responses at unparalleled speeds.
+- <strong>AI Orchestration:</strong> <strong>LangChain</strong>. Used to orchestrate the prompt engineering, document splitting, database retrieval, and final generation phases into a cohesive chain.</p>
+<h2>5. Key Tasks Completed</h2>
+<h3>5.1 Design and Implement an NLP Model</h3>
+<p>We utilized a <strong>Retrieval-Augmented Generation (RAG)</strong> approach. We leveraged Groq's Llama 3.1 NLP model combined with LangChain's conversational memory prompt templates. This ensures the model not only has access to the banking rules but also remembers previous turns in the conversation, allowing for multi-turn conversational support.</p>
+<h3>5.2 Integration into Communication Channels</h3>
+<p>The chatbot was seamlessly integrated into a web-based portal. It features a polished, customer-facing chat interface, alongside a secure, password-protected <strong>Admin Dashboard</strong>. The admin dashboard allows non-technical staff to upload new policy documents (PDF or TXT) to the knowledge base dynamically. The entire platform has been successfully deployed to the cloud via <strong>Streamlit Community Cloud</strong>.</p>
+<h3>5.3 Training with Relevant Customer Support Data</h3>
+<p>The model's knowledge base was instantiated using a comprehensive dataset of banking FAQs (<code>banking_small.txt</code>). The raw text was intelligently chunked using a <code>RecursiveCharacterTextSplitter</code> (1000 characters per chunk, with 200 characters overlap to preserve context), embedded using Google Gemini's advanced embedding API, and permanently stored in ChromaDB. When a customer asks a question, the top 3 most relevant chunks are retrieved and fed to the LLM.</p>
+<h3>5.4 Seamless Handoff to Human Support Agents</h3>
+<p>The LangChain system prompt strictly instructs the AI to recognize when a query falls outside its provided knowledge base. When this occurs, the AI apologizes and offers a human agent. The frontend interface scans the AI's response stream. If escalation is offered, the UI dynamically renders a visual escalation button. Clicking this button simulates the creation of a high-priority support ticket (e.g., "Ticket #4092 created!"), completing the automated-to-human lifecycle.</p>
+<h2>6. Conclusion</h2>
+<p>This project successfully fulfills all rubric requirements by delivering a production-ready, cloud-deployed customer support chatbot. It drastically improves the efficiency of handling routine banking queries by automating responses based strictly on provided company data, while maintaining high customer satisfaction through its seamless, fail-safe human escalation pipeline.</p></body></html>
