@@ -15,7 +15,7 @@ CHROMA_PATH = os.path.join(os.path.dirname(__file__), "chroma_db")
 def get_llm(provider: str, api_key: str):
     if provider == "Groq":
         os.environ["GROQ_API_KEY"] = api_key
-        return ChatGroq(model_name="llama3-8b-8192", temperature=0)
+        return ChatGroq(model_name="llama-3.1-8b-instant", temperature=0)
     elif provider == "Google Gemini":
         os.environ["GOOGLE_API_KEY"] = api_key
         from langchain_google_genai import ChatGoogleGenerativeAI
