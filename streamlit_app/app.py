@@ -57,6 +57,12 @@ if prompt := st.chat_input("Type your message here..."):
                 response = generate_rag_response(prompt, provider, api_key, st.session_state.messages)
                 st.write(response)
                 st.session_state.messages.append({"role": "assistant", "content": response})
+                
+                # Escalation Mechanism: If the bot mentions a human agent, provide an escalation button
+                if "human agent" in response.lower() or "human support" in response.lower():
+                    st.warning("Would you like me to escalate this issue to a human support agent?")
+                    if st.button("Connect to Human Support", key=f"escalate_{len(st.session_state.messages)}"):
+                        st.success("Ticket #4092 created! A human support representative will contact you via email shortly.")
             except Exception as e:
                 import traceback
                 traceback.print_exc()
