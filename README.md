@@ -12,8 +12,14 @@ A Production-Ready AI-Powered Customer Support Platform built with Streamlit, Gr
 
 - **Retrieval Augmented Generation (RAG)**: Chatbot grounds answers on company documents.
 - **Admin Dashboard**: Upload and manage Knowledge Base documents directly from the UI.
+- **Seamless Human Escalation**: Automatically offers a hand-off to human support if the AI cannot resolve the query.
 - **Lightning Fast Inference**: Powered by Groq's specialized cloud hardware for Llama 3.
-- **100% Free**: Uses entirely free tiers of Groq and Google AI Studio APIs.
+
+## Machine Learning & NLP Models Used
+
+This project implements state-of-the-art natural language processing models to understand and respond to customer queries:
+- **LLM (Natural Language Processing)**: `llama3-8b-8192` via Groq. Used for intent understanding, conversation management, and generating human-like text responses.
+- **Embedding Model (Machine Learning)**: `models/gemini-embedding-2` via Google AI. Used to vectorize the banking support data and train/populate the vector database for the RAG pipeline.
 
 ## Installation & Local Development
 
