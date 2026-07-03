@@ -1,9 +1,0 @@
-streamlit
-langchain
-langchain-openai
-langchain-google-genai
-langchain-community
-langchain-chroma
-chromadb
-pypdf
-python-dotenv
